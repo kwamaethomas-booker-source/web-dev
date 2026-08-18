@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music | Prodby.MZ3</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <a class="logo" href="index.html">prodby.mz3<span>.</span></a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a class="nav-link active" href="music.html">Music</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a class="cart-link" href="cart.html">🛒 Cart <span id="cart-count" class="cart-count-badge">0</span></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Beat <span>Library</span></h1>
+            <p>Browse recent instrumentals and demos — pick what fits your project.</p>
+            <p>New beats added regularly.</p>
+            <a class="licenses-link" href="contact.html">Licensing &amp; Terms</a>
+        </section>
+
+        <div class="storefront-banner">Buy 2, get 1 free — ask about bulk deals for larger projects</div>
+
+        <div class="storefront-tools">
+            <input class="storefront-search" type="text" placeholder="Search beats by name or mood...">
+            <div class="storefront-filters">
+                <button class="filter-chip" type="button">Genre: Opium</button>
+                <button class="filter-chip" type="button">Genre: Trap</button>
+                <button class="filter-chip" type="button">Genre: R&B</button>
+                <button class="filter-chip" type="button">BPM: 140–160</button>
+                <button class="filter-chip" type="button">Key: Minor</button>
+            </div>
+        </div>
+
+        <section class="music-grid">
+            <div class="player-card">
+                <div class="artwork">
+                    <span class="badge">New</span>
+                    <img src="IMAGES/843e268018aa05ace17252d52db536df.jpg" alt="!0P1UM! artwork">
+                </div>
+                <div class="player-content">
+                    <div class="track-title">!0P1UM!</div>
+                    <div class="track-info">Dark • 149 BPM • Opium</div>
+                    <audio controls preload="metadata">
+                        <source src="!0P1UM!.wav" type="audio/wav">
+                    </audio>
+                    <button class="btn-purchase" type="button" onclick="addToCartAndGo('!0P1UM!', '$35', this)">Add to Cart <span class="price">$35</span></button>
+                </div>
+            </div>
+
+            <div class="player-card">
+                <div class="artwork">
+                    <span class="badge">Hot</span>
+                    <img src="IMAGES/774143f58f6e4704cd31abde5d4c880b.jpg" alt="ADDICT artwork">
+                </div>
+                <div class="player-content">
+                    <div class="track-title">ADDICT</div>
+                    <div class="track-info">Chill • 160 BPM • Opium</div>
+                    <audio controls preload="metadata">
+                        <source src="ADDICT.wav" type="audio/wav">
+                    </audio>
+                    <button class="btn-purchase" type="button" onclick="addToCartAndGo('ADDICT', '$40', this)">Add to Cart <span class="price">$40</span></button>
+                </div>
+            </div>
+
+            <div class="player-card">
+                <div class="artwork">
+                    <span class="badge">Exclusive</span>
+                    <img src="IMAGES/bfeaf227b01031a595e2a5c5ce58dbe4.jpg" alt="BL1NK artwork">
+                </div>
+                <div class="player-content">
+                    <div class="track-title">BL1NK</div>
+                    <div class="track-info">R&amp;B • 143 BPM • Opium</div>
+                    <audio controls preload="metadata">
+                        <source src="BL1NK.wav" type="audio/wav">
+                    </audio>
+                    <button class="btn-purchase" type="button" onclick="addToCartAndGo('BL1NK', '$30', this)">Add to Cart <span class="price">$30</span></button>
+                </div>
+            </div>
+
+            <div class="player-card">
+                <div class="artwork">
+                    <span class="badge">Classic</span>
+                    <img src="IMAGES/ca77f950664897d2c872ae17dd25d871.jpg" alt="GRAN artwork">
+                </div>
+                <div class="player-content">
+                    <div class="track-title">GRAN</div>
+                    <div class="track-info">Catchy • 140 BPM • Opium</div>
+                    <audio controls preload="metadata">
+                        <source src="gran.wav" type="audio/wav">
+                    </audio>
+                    <button class="btn-purchase" type="button" onclick="addToCartAndGo('GRAN', '$45', this)">Add to Cart <span class="price">$45</span></button>
+                </div>
+            </div>
+
+            <div class="player-card">
+                <div class="artwork">
+                    <span class="badge">Limited</span>
+                    <img src="IMAGES/cd6e6473257424f7e6681e1427cb4a94.jpg" alt="XTRA artwork">
+                </div>
+                <div class="player-content">
+                    <div class="track-title">XTRA</div>
+                    <div class="track-info">Trap • 150 BPM • Hard-hitting</div>
+                    <audio controls preload="metadata">
+                        <source src="XTRA.wav" type="audio/wav">
+                    </audio>
+                    <button class="btn-purchase" type="button" onclick="addToCartAndGo('XTRA', '$38', this)">Add to Cart <span class="price">$38</span></button>
+                </div>
+            </div>
+
+            <div class="player-card">
+                <div class="artwork">
+                    <span class="badge">Fresh</span>
+                    <img src="IMAGES/885ff2c15bb548919cebba745e9d56f5.jpg" alt="W4RP artwork">
+                </div>
+                <div class="player-content">
+                    <div class="track-title">W4RP</div>
+                    <div class="track-info">Ambient • 153 BPM • Celestial</div>
+                    <audio controls preload="metadata">
+                        <source src="Warp.wav" type="audio/wav">
+                    </audio>
+                    <button class="btn-purchase" type="button" onclick="addToCartAndGo('W4RP', '$42', this)">Add to Cart <span class="price">$42</span></button>
+                </div>
+            </div>
+
+            <div class="player-card">
+                <div class="artwork">
+                    <span class="badge">Preview</span>
+                    <img src="IMAGES/e6348dfe0a4c65c152a06aee0efc2a13.jpg" alt="EARTH">
+                </div>
+                <div class="player-content">
+                    <div class="track-meta">
+                        <div class="track-title">EARTH (Preview)</div>
+                        <div class="track-info">Dark • 149 BPM • Opium</div>
+                    </div>
+                    <div class="audio-controls">
+                        <audio controls preload="metadata">
+                            <source src="earth.wav" type="audio/wav">
+                        </audio>
+                    </div>
+                    <div class="controls-row">
+                        <button class="btn-purchase" type="button" onclick="addToCartAndGo('EARTH', '$35', this)">Add to Cart <span class="price">$35</span></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="player-card">
+                <div class="artwork">
+                    <span class="badge">Preview</span>
+                    <img src="IMAGES/8e2f73521cfd35b7a49b5ac1ffcc941e.jpg" alt="L3VIN">
+                </div>
+                <div class="player-content">
+                    <div class="track-meta">
+                        <div class="track-title">L3VIN</div>
+                        <div class="track-info">Chill • 160 BPM • Opium</div>
+                    </div>
+                    <div class="audio-controls">
+                        <audio controls preload="metadata">
+                            <source src="L3VIN.wav" type="audio/wav">
+                        </audio>
+                    </div>
+                    <div class="controls-row">
+                        <button class="btn-purchase" type="button" onclick="addToCartAndGo('L3VIN', '$40', this)">Add to Cart <span class="price">$40</span></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="player-card">
+                <div class="artwork">
+                    <span class="badge">Preview</span>
+                    <img src="IMAGES/5fdd25175ecf7f6af528639020bbff51.jpg" alt="BR4KES">
+                </div>
+                <div class="player-content">
+                    <div class="track-meta">
+                        <div class="track-title">BR4KES</div>
+                        <div class="track-info">Dark • 143 BPM • Opium</div>
+                    </div>
+                    <div class="audio-controls">
+                        <audio controls preload="metadata">
+                            <source src="BR4KES.wav" type="audio/wav">
+                        </audio>
+                    </div>
+                    <div class="controls-row">
+                        <button class="btn-purchase" type="button" onclick="addToCartAndGo('BR4KES', '$30', this)">Add to Cart <span class="price">$30</span></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="player-card">
+                <div class="artwork">
+                    <span class="badge">Preview</span>
+                    <img src="IMAGES/9b63cd4093ba6375e81dade358b82449.jpg" alt="DTE">
+                </div>
+                <div class="player-content">
+                    <div class="track-meta">
+                        <div class="track-title">DTE</div>
+                        <div class="track-info">Catchy • 140 BPM • Opium</div>
+                    </div>
+                    <div class="audio-controls">
+                        <audio controls preload="metadata">
+                            <source src="DTE.wav" type="audio/wav">
+                        </audio>
+                    </div>
+                    <div class="controls-row">
+                        <button class="btn-purchase" type="button" onclick="addToCartAndGo('DTE', '$45', this)">Add to Cart <span class="price">$45</span></button>
+                    </div>
+                </div>
+            </div>
+            
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Prodby.MZ3. All rights reserved.</p>
+    </footer>
+    <script src="cart.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const searchInput = document.querySelector('.storefront-search');
+            const cards = Array.from(document.querySelectorAll('.music-grid .player-card'));
+
+            if (!searchInput || !cards.length) {
+                return;
+            }
+
+            const normalize = (value) => value.trim().toLowerCase();
+
+            const filterCards = () => {
+                const query = normalize(searchInput.value);
+                cards.forEach((card) => {
+                    const title = normalize(card.querySelector('.track-title')?.textContent ?? '');
+                    const info = normalize(card.querySelector('.track-info')?.textContent ?? '');
+                    const matches = title.includes(query) || info.includes(query);
+                    card.style.display = matches ? '' : 'none';
+                });
+            };
+
+            searchInput.addEventListener('input', filterCards);
+        });
+    </script>
+</body>
+</html>

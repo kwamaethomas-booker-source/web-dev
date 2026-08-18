@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Prodby.MZ3</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <a class="logo" href="index.html">prodby.mz3<span>.</span></a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="music.html">Music</a></li>
+                    <li><a class="nav-link active" href="contact.html">Contact</a></li>
+                    <li><a class="cart-link" href="cart.html">🛒 Cart <span id="cart-count" class="cart-count-badge">0</span></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Get in <span>Touch</span></h1>
+            <p>Have a project, sync request, or licensing question? Drop a quick note and I’ll reply within a day.</p>
+        </section>
+
+        <section>
+            <div class="contact-card contact-layout">
+                <div class="contact-panel">
+                    <form action="mailto:contact@prodbymz3.com" method="post" enctype="text/plain">
+                        <div>
+                            <label for="name">Name</label>
+                            <input id="name" name="name" type="text" placeholder="Your name">
+                        </div>
+                        <div>
+                            <label for="email">Email</label>
+                            <input id="email" name="email" type="email" placeholder="Your email">
+                        </div>
+                        <div>
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" placeholder="Tell me about your project or licensing need"></textarea>
+                        </div>
+                        <button class="btn" type="submit">Send</button>
+                    </form>
+                </div>
+
+                <div class="contact-panel">
+                    <p class="contact-note">Usually replies within 24 hours.</p>
+                    <p class="contact-email">contact@prodbymz3.com</p>
+                    <div class="social-links" aria-label="Social links">
+                        <a href="https://www.instagram.com" target="_blank" rel="noreferrer" aria-label="Instagram">IG</a>
+                        <a href="https://www.youtube.com/@5STARR_MZ3" target="_blank" rel="noreferrer" aria-label="YouTube">YT</a>
+                        <a href="https://soundcloud.com/kwamae-booker-48514732" target="_blank" rel="noreferrer" aria-label="SoundCloud">SC</a>
+                        <a href="https://www.beatstars.com/kwamaebooker5" target="_blank" rel="noreferrer" aria-label="BeatStars">BS</a>
+                    </div>
+                    <p class="contact-meta"><strong>Location:</strong> Available worldwide</p>
+                    <p class="contact-meta"><strong>Timezone:</strong> Flexible for remote projects</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Prodby.MZ3. All rights reserved.</p>
+    </footer>
+    <script src="cart.js"></script>
+</body>
+</html>

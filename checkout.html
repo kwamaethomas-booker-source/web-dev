@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | Prodby.MZ3</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="cart.js"></script>
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <a class="logo" href="index.html">prodby.mz3<span>.</span></a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="music.html">Music</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Complete <span>Purchase</span></h1>
+            <p>Enter your email and we’ll send order and license details to your inbox.</p>
+        </section>
+
+        <section class="cart-layout">
+            <div class="cart-card">
+                <h2 class="section-title">Your <span>Order</span></h2>
+                <div id="checkout-items"></div>
+            </div>
+
+            <div class="cart-card summary-card">
+                <h2 class="section-title">Contact <span>Details</span></h2>
+                <form id="checkout-form" class="checkout-form">
+                    <label for="checkout-email">Email</label>
+                    <input id="checkout-email" name="email" type="email" placeholder="you@example.com" required>
+
+                    <div class="card-fields">
+                        <label for="card-name">Name on card</label>
+                        <input id="card-name" name="card-name" type="text" placeholder="First Last" required>
+
+                        <label for="card-number">Card number</label>
+                        <input id="card-number" name="card-number" type="text" inputmode="numeric" placeholder="1234 5678 9012 3456" required>
+
+                        <div class="card-inline-fields">
+                            <div>
+                                <label for="card-expiry">Expiry</label>
+                                <input id="card-expiry" name="card-expiry" type="text" placeholder="MM/YY" required>
+                            </div>
+                            <div>
+                                <label for="card-cvv">CVV</label>
+                                <input id="card-cvv" name="card-cvv" type="text" inputmode="numeric" placeholder="123" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a class="coupon-link" href="#">Have a promo code?</a>
+                    <label class="terms-row" for="terms-check">
+                        <input id="terms-check" name="terms" type="checkbox" required>
+                        <span>I agree to the <a href="contact.html">licensing terms</a>.</span>
+                    </label>
+                    <button class="btn full-width" type="submit">Place Order</button>
+                    <div class="payment-icons" aria-label="Accepted payment methods">
+                        <span class="payment-badge">Stripe</span>
+                        <span class="payment-badge">PayPal</span>
+                        <span class="payment-badge">Apple Pay</span>
+                        <span class="payment-badge">VISA</span>
+                        <span class="payment-badge">Mastercard</span>
+                    </div>
+                    <div class="secure-note">🔒 Payments are secured and encrypted</div>
+                    <p id="checkout-message" class="checkout-message">We’ll send order updates to this email; purchased tracks will be available for download after confirmation.</p>
+                </form>
+                <div class="summary-row"><span>Subtotal</span><strong id="checkout-subtotal">$0.00</strong></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Prodby.MZ3. All rights reserved.</p>
+    </footer>
+</body>
+</html>

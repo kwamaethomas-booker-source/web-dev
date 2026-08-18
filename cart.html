@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart | Prodby.MZ3</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="cart.js"></script>
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <a class="logo" href="index.html">prodby.mz3<span>.</span></a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="music.html">Music</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Your <span>Cart</span></h1>
+            <p>Review the beats you selected and continue to checkout when you're ready.</p>
+        </section>
+
+        <section class="cart-layout">
+            <div class="cart-card">
+                <div id="empty-cart" class="empty-cart">Your cart is empty. Choose a beat from the library to get started.</div>
+                <div id="cart-items"></div>
+            </div>
+
+            <div class="cart-card summary-card" id="cart-summary">
+                <h2 class="section-title">Order <span>Summary</span></h2>
+                <div class="summary-row"><span>Subtotal</span><strong id="cart-subtotal">$0.00</strong></div>
+                <a class="btn full-width" href="checkout.html">Proceed to Checkout</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Prodby.MZ3. All rights reserved.</p>
+    </footer>
+</body>
+</html>
